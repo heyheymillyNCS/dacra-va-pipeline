@@ -1,0 +1,68 @@
+# Virtual environments
+object_detection_env/
+action_model_env/
+venv/
+.env/
+.env.* 
+.envrc
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+pip-wheel-metadata/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and runtime files
+*.log
+logs/
+cpu_ram_log.txt
+gpu_log.csv
+performance_log.csv
+prediction_log.csv
+
+# Large model artifacts (use Git LFS instead)
+# Consider tracking these with LFS rather than in repo
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.ckpt
+*.weights
+models/
+weights/
+
+# Data and media (if datasets are large)
+datasets/
+workspace/yolov8m/data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+*.avi
+*.mov
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git LFS metadata (if used)
+.gitattributes

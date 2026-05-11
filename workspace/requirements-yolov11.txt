@@ -1,0 +1,5 @@
+# Minimal requirements for YOLOv11 (Ultralytics package is still 8.x)
+# For CUDA, install torch/torchvision from the matching PyTorch index URL.
+ultralytics>=8.4.0
+torch>=2.5,<2.6
+torchvision>=0.20,<0.21
